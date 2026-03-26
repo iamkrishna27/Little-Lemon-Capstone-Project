@@ -1,0 +1,155 @@
+.booking-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f9f8 0%, #f0f2ef 100%);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Poppins', 'Roboto', sans-serif;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&h=400&fit=crop') center/cover;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  color: white;
+  animation: slideDown 0.8s ease-out;
+  padding: 0 20px;
+}
+
+.restaurant-name {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.leaf-icon {
+  font-size: 3rem;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  opacity: 0.95;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.booking-container {
+  max-width: 600px;
+  margin: -80px auto 0;
+  padding: 0 2rem 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.booking-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 2rem 1.5rem 1.5rem;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.booking-header h2 {
+  font-size: 2.2rem;
+  color: #2c3e2f;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.booking-subtitle {
+  color: #6b7c6b;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e0e4e0;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #495e57;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.feature-icon {
+  font-size: 1.1rem;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 300px;
+  }
+  
+  .restaurant-name {
+    font-size: 2.5rem;
+  }
+  
+  .leaf-icon {
+    font-size: 2rem;
+  }
+  
+  .tagline {
+    font-size: 1rem;
+  }
+  
+  .booking-container {
+    margin-top: -60px;
+    padding: 0 1rem 1rem;
+  }
+  
+  .booking-header {
+    padding: 1.5rem 1rem 1rem;
+  }
+  
+  .booking-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .features {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  
+  .feature {
+    width: 100%;
+    justify-content: center;
+  }
+  
+}
