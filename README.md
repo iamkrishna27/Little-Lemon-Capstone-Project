@@ -1,106 +1,112 @@
-<style>
-  /* 🎬 README Animations */
-  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
-  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-  @keyframes glow { 0%, 100% { text-shadow: 0 0 4px #61dafb, 0 0 8px #61dafb; } 50% { text-shadow: 0 0 12px #61dafb, 0 0 20px #61dafb; } }
-  @keyframes slideIn { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: translateX(0); } }
-  @keyframes borderPulse { 0%, 100% { border-color: #30363d; } 50% { border-color: #61dafb; } }
+<div align="center">
 
-  .anim-pulse { animation: pulse 2s infinite; }
-  .anim-float { animation: float 3s ease-in-out infinite; display: inline-block; }
-  .anim-glow { animation: glow 2.5s ease-in-out infinite; }
-  .anim-slide { animation: slideIn 0.5s ease-out both; }
-  .anim-border { animation: borderPulse 3s infinite; }
+<!-- Animated Wave Banner -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=React%20App%20Universe&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Bootstrapped%20with%20Create%20React%20App&descAlignY=55&descSize=18)
 
-  .cmd-box {
-    background: #0d1117; border: 1px solid #30363d; border-radius: 8px;
-    padding: 10px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: #58a6ff; margin: 6px 0 10px; transition: all 0.3s;
-  }
-  .cmd-box:hover { border-color: #61dafb; box-shadow: 0 0 10px rgba(97,218,251,0.25); }
+<!-- Animated Typing Text -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=61DAFB&center=true&vCenter=true&width=600&lines=Welcome+to+your+React+Universe+%F0%9F%9A%80;Build.+Ship.+Iterate.+Repeat.;Powered+by+Create+React+App+%E2%9A%9B%EF%B8%8F)](https://git.io/typing-svg)
 
-  .warning-box {
-    background: #2d1215; border-left: 4px solid #f85149; padding: 12px;
-    border-radius: 6px; margin: 10px 0; color: #f85149;
-  }
+<!-- Badges -->
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![CRA](https://img.shields.io/badge/Create_React_App-09D3AC?style=for-the-badge&logo=createreactapp&logoColor=white)
+![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 
-  .link-grid {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 10px; margin: 14px 0;
-  }
-  .link-card {
-    background: #161b22; border: 1px solid #30363d; border-radius: 8px;
-    padding: 12px; text-decoration: none; color: #c9d1d9; transition: all 0.3s;
-    display: block;
-  }
-  .link-card:hover {
-    border-color: #61dafb; transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(97,218,251,0.15); color: #fff;
-  }
-  .link-card small { color: #8b949e; display: block; margin-top: 4px; }
-</style>
+![Stars](https://img.shields.io/github/stars/your-username/your-repo?style=social)
+![Forks](https://img.shields.io/github/forks/your-username/your-repo?style=social)
+
+</div>
+
+---
+
+## ⚡ Available Scripts — Your Command Center
 
 <div align="center">
-  <span class="anim-float">⚛️</span>
-  <h1 class="anim-glow">Welcome to Your React Universe</h1>
-  <p><em>Bootstrapped with <a href="https://github.com/facebook/create-react-app">Create React App</a> — where empty folders become living, breathing applications.</em></p>
-  <img src="https://img.shields.io/badge/status-ready%20to%20code-00D4AA?style=for-the-badge&logo=react&logoColor=white" alt="Status" class="anim-pulse" />
+
+![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header)
+
 </div>
+
+In the project directory, you can run these spells to bend the app to your will:
+
+<details open>
+<summary><h3>🟢 <code>npm start</code> — Ignite the Engine</h3></summary>
+
+Runs the app in **development mode**.
+
+🔗 Open [http://localhost:3000](http://localhost:3000) to watch it come alive in your browser.
+
+- 🔁 The page **auto-reloads** the moment you save a change
+- 🐛 Lint errors surface right in your console — no surprises
+
+</details>
+
+<details>
+<summary><h3>🧪 <code>npm test</code> — Summon the Guardians</h3></summary>
+
+Launches the test runner in **interactive watch mode**, your tireless sentinel against regressions.
+
+📖 Learn more about [running tests](https://facebook.github.io/create-react-app/docs/running-tests).
+
+</details>
+
+<details>
+<summary><h3>📦 <code>npm run build</code> — Forge for Production</h3></summary>
+
+Builds your app for production into the `build` folder.
+
+- ⚛️ Correctly bundles React in production mode
+- 🗜️ Minifies + optimizes for maximum performance
+- 🔐 Filenames include content hashes for cache-busting
+
+**Your app is ready to conquer the internet.** 🌍
+
+📖 See the [deployment guide](https://facebook.github.io/create-react-app/docs/deployment) for next steps.
+
+</details>
+
+<details>
+<summary><h3>⚠️ <code>npm run eject</code> — Break the Glass</h3></summary>
+
+> **🔴 This is a ONE-WAY operation. Once you `eject`, there's no going back!**
+
+If the default build tools and config don't cut it anymore, `eject` removes the single build dependency and copies **every config file** (webpack, Babel, ESLint, etc.) straight into your project.
+
+- ✅ Full control over your tooling
+- ❌ No more hiding behind the abstraction
+- 🧭 You're now the captain *and* the mechanic
+
+> 💡 Most projects never need this. The default setup handles small-to-medium apps beautifully. But when you need to bend the machine to your will — the hatch is open.
+
+</details>
 
 ---
 
-## 🎛️ The Control Panel
+## 🌌 Learn More & Expand Your Powers
 
-<div class="anim-slide" style="animation-delay: 0.1s">
-In your project directory, these commands are your levers, dials, and launch buttons:
+<div align="center">
+
+![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&section=header)
+
 </div>
 
-### ⚡ `npm start` — *Ignition Sequence*
-<div class="cmd-box">npm start</div>
-Fires up the app in **development mode**.  
-Open [http://localhost:3000](http://localhost:3000) and watch your code materialize in the browser.  
-🔁 Edit → Save → **Instant reload**. Like magic, but reproducible.  
-🐛 Lint errors? They’ll politely announce themselves in the console.
-
-### 🧪 `npm test` — *The Proving Grounds*
-<div class="cmd-box">npm test</div>
-Launches the test runner in **interactive watch mode**. Your code, under pressure.  
-📖 Dive deeper: [Running Tests](https://facebook.github.io/create-react-app/docs/running-tests)
-
-### 📦 `npm run build` — *Launch Sequence*
-<div class="cmd-box">npm run build</div>
-Compresses your entire app into the `build` folder, optimized for the real world.  
-⚡ React bundled in production mode. Minified. Hashed filenames. Cache-ready.  
-🌍 **Your app is ready to be deployed.**  
-🚀 Guide: [Deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### ☢️ `npm run eject` — *Point of No Return*
-<div class="warning-box">
-  <strong>⚠️ WARNING: This is a one-way operation. Once you eject, you can't go back.</strong>
-</div>
-Not satisfied with the build tooling? Eject at any time. This command removes the single build dependency and copies **every** configuration file and transitive dependency — webpack, Babel, ESLint, all of it — directly into your project.  
-🔓 Total control. 🔧 Total responsibility.  
-You may never need this. The curated setup handles small and mid-sized projects beautifully — but the escape hatch is there for the day you outgrow it.
-
----
-
-## 📚 Go Deeper
-
-<div class="link-grid">
-  <a href="https://facebook.github.io/create-react-app/docs/getting-started" class="link-card">🧭 <strong>CRA Docs</strong><small>The official field manual</small></a>
-  <a href="https://reactjs.org/" class="link-card">⚛️ <strong>Learn React</strong><small>Master the core library</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/code-splitting" class="link-card">✂️ <strong>Code Splitting</strong><small>Ship less, load faster</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size" class="link-card">📊 <strong>Bundle Analysis</strong><small>See what's really inside</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app" class="link-card">📱 <strong>PWA Guide</strong><small>Offline-ready & installable</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/advanced-configuration" class="link-card">🔧 <strong>Advanced Config</strong><small>Bend the tooling to your will</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/deployment" class="link-card">🚢 <strong>Deployment</strong><small>Get it live, anywhere</small></a>
-  <a href="https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify" class="link-card">🐛 <strong>Build Fails?</strong><small>Don't panic. Fix it.</small></a>
-</div>
+| 🔗 Resource | 📘 Description |
+|---|---|
+| [Create React App Docs](https://facebook.github.io/create-react-app/docs/getting-started) | The complete grimoire |
+| [React Docs](https://reactjs.org/) | Master the framework itself |
+| [Code Splitting](https://facebook.github.io/create-react-app/docs/code-splitting) | Slice your bundle like a ninja 🥷 |
+| [Analyzing Bundle Size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size) | X-ray your build's anatomy 🩻 |
+| [Progressive Web App](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app) | Make it work offline, like magic ✨ |
+| [Advanced Configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration) | Tweak the hidden dials 🔧 |
+| [Deployment](https://facebook.github.io/create-react-app/docs/deployment) | Launch it into the wild 🚀 |
+| [Build Won't Minify?](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify) | Exorcise the demons 👻 |
 
 ---
 
 <div align="center">
-  <em class="anim-glow">Now go build something worth deploying.</em> ✨
-</div>
 
-> 💡 **Note on animations:** CSS keyframes render beautifully in VS Code, GitHub Pages, and most modern Markdown viewers. GitHub's web UI may strip `<style>` blocks for security, but all content remains fully readable and functional without animations.
+### 💫 Now go build something that makes the internet jealous.
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer)
+
+</div>
